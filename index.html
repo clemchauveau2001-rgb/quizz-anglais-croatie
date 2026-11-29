@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A3550">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}</style>
+</head>
+<body>
+<title>Anglais pour la Croatie</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap">
+<style>
+/* Layout : un bandeau « mer Adriatique » en haut de chaque écran, une colonne de cartes en dessous,
+   une barre d'onglets fixe en bas comme une appli de téléphone. Gros textes, gros boutons. */
+:root {
+  --bg: #F2F6F7;
+  --surface: #FFFFFF;
+  --ink: #0D2734;
+  --muted: #557080;
+  --line: #D6E2E6;
+  --sea: #0C6E8C;
+  --sea-soft: #DCEFF4;
+  --on-sea: #FFFFFF;
+  --hero-a: #0A3550;
+  --hero-b: #1592AE;
+  --on-hero: #FFFFFF;
+  --sun: #FFC54D;
+  --sun-soft: #FDF0D2;
+  --sun-ink: #7A5200;
+  --coral: #D4553C;
+  --coral-soft: #FADFD8;
+  --red: #D21F3C;
+  --chk: #FFFFFF;
+  --ok: #1B7347;
+  --ok-soft: #DAF0E2;
+  --ko: #B3261E;
+  --ko-soft: #F9E0DD;
+  --shadow: 0 12px 32px rgba(10, 53, 80, 0.12);
+  --display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --body: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #081821; --surface: #10232D; --ink: #E4EEF1; --muted: #92ACB7; --line: #223D49;
+    --sea: #5CC3DF; --sea-soft: #12394A; --on-sea: #06202B; --hero-a: #04141D; --hero-b: #0C5470;
+    --sun: #FFCB5C; --sun-soft: #3A2E12; --sun-ink: #FFD98A; --coral: #F08A72; --coral-soft: #44221A;
+    --red: #E5485F; --chk: #F3F7F8; --ok: #62CC92; --ok-soft: #12352A; --ko: #F28B82; --ko-soft: #3E1C1A;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.35); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #081821; --surface: #10232D; --ink: #E4EEF1; --muted: #92ACB7; --line: #223D49;
+  --sea: #5CC3DF; --sea-soft: #12394A; --on-sea: #06202B; --hero-a: #04141D; --hero-b: #0C5470;
+  --sun: #FFCB5C; --sun-soft: #3A2E12; --sun-ink: #FFD98A; --coral: #F08A72; --coral-soft: #44221A;
+  --red: #E5485F; --chk: #F3F7F8; --ok: #62CC92; --ok-soft: #12352A; --ko: #F28B82; --ko-soft: #3E1C1A;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.35); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--body); font-size: 18px; line-height: 1.5;
+  padding-bottom: calc(104px + env(safe-area-inset-bottom, 0px));
+}
+body.no-tabs { padding-bottom: 40px; }
+.inner {
+  max-width: 640px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+button { font: inherit; color: inherit; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.ico { width: 24px; height: 24px; flex-shrink: 0; }
+
+/* ---------- bandeau mer ---------- */
+.hero {
+  position: relative; color: var(--on-hero);
+  background:
+    radial-gradient(circle at 88% 12%, rgba(255, 213, 120, 0.55) 0, rgba(255, 213, 120, 0) 26%),
+    linear-gradient(168deg, var(--hero-a) 0%, var(--hero-b) 100%);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 18px);
+  padding-bottom: 76px;
+}
+.hero.compact { padding-bottom: 60px; }
+.waves { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 46px; display: block; }
+.waves .w1 { fill: var(--bg); }
+.waves .w2 { fill: var(--bg); opacity: 0.35; }
+.hero-in { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 14px; }
+.hero-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; letter-spacing: 0.02em; }
+.checker { width: 42px; height: 14px; border-radius: 3px; flex-shrink: 0;
+  background: conic-gradient(var(--red) 25%, var(--chk) 0 50%, var(--red) 0 75%, var(--chk) 0) 0 0 / 14px 14px; }
+.switch { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px 5px 5px; border-radius: 99px;
+  background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.3); color: var(--on-hero); cursor: pointer; font-size: 15px; font-weight: 700; }
+.switch .av { width: 30px; height: 30px; font-size: 15px; }
+.hero h1 { font-family: var(--display); font-weight: 800; font-size: clamp(34px, 9vw, 50px); line-height: 1.02; margin: 4px 0 0; letter-spacing: -0.015em; text-wrap: balance; }
+.hero p { margin: 0; font-size: 18px; max-width: 30em; opacity: 0.92; }
+.hello-name { font-family: var(--display); font-weight: 600; font-size: 24px; }
+.count { display: flex; align-items: flex-end; gap: 14px; }
+.count-n { font-family: var(--display); font-weight: 800; font-size: clamp(84px, 26vw, 128px); line-height: 0.8; color: var(--sun); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.count-l { font-size: 20px; line-height: 1.25; font-weight: 700; padding-bottom: 4px; }
+.count-msg { font-family: var(--display); font-weight: 800; font-size: clamp(30px, 8vw, 42px); line-height: 1.05; color: var(--sun); text-wrap: balance; }
+.hero-progress { display: flex; flex-direction: column; gap: 8px; }
+.hero-progress .bar { height: 10px; border-radius: 99px; background: rgba(255, 255, 255, 0.22); overflow: hidden; }
+.hero-progress .bar i { display: block; height: 100%; background: var(--sun); border-radius: 99px; transition: width 0.35s; }
+.hero-progress .meta { display: flex; justify-content: space-between; gap: 10px; font-size: 15px; font-weight: 700; }
+.quit { background: none; border: none; color: var(--on-hero); text-decoration: underline; cursor: pointer; font-size: 15px; padding: 6px 0; opacity: 0.9; }
+
+/* ---------- contenu ---------- */
+#view { display: flex; flex-direction: column; gap: 26px; position: relative; z-index: 2; margin-top: -52px; }
+.section { display: flex; flex-direction: column; gap: 12px; }
+h2 { font-family: var(--display); font-weight: 800; font-size: 24px; margin: 0; line-height: 1.15; text-wrap: balance; }
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.section-head span { font-size: 15px; color: var(--muted); }
+.card { background: var(--surface); border-radius: 20px; padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 14px; }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.muted { color: var(--muted); margin: 0; }
+.big { font-family: var(--display); font-weight: 600; font-size: clamp(23px, 6vw, 30px); line-height: 1.18; margin: 0; text-wrap: balance; }
+.phon { color: var(--muted); font-style: italic; margin: 0; }
+.row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.btn { font-weight: 700; font-size: 19px; padding: 15px 24px; border-radius: 14px; border: none; background: var(--sea); color: var(--on-sea); cursor: pointer; }
+.btn.small { padding: 10px 18px; font-size: 16px; border-radius: 12px; }
+.btn.ghost { background: var(--sea-soft); color: var(--sea); }
+.btn.listen { display: inline-flex; align-items: center; gap: 8px; background: var(--sea-soft); color: var(--sea); padding: 10px 16px; font-size: 16px; border-radius: 12px; }
+.btn.listen .ico { width: 20px; height: 20px; }
+.link { background: none; border: none; padding: 0; color: var(--sea); text-decoration: underline; cursor: pointer; font-size: inherit; }
+
+/* billet d'embarquement */
+.ticket { background: var(--surface); border-radius: 22px; box-shadow: var(--shadow); padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+.tk-route { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
+.tk-col { display: flex; flex-direction: column; min-width: 0; }
+.tk-col.right { text-align: right; }
+.tk-lab { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.tk-col b { font-family: var(--display); font-size: 20px; line-height: 1.15; }
+.tk-plane { color: var(--sea); display: flex; align-items: center; gap: 6px; }
+.tk-plane::before, .tk-plane::after { content: ""; width: 18px; border-top: 2px dotted var(--line); }
+.tk-tear { position: relative; border-top: 2px dashed var(--line); margin: 0 -20px; }
+.tk-tear::before, .tk-tear::after { content: ""; position: absolute; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg); }
+.tk-tear::before { left: -11px; }
+.tk-tear::after { right: -11px; }
+.tk-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tk-stat { display: flex; flex-direction: column; min-width: 0; }
+.tk-stat b { font-family: var(--display); font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; }
+.tk-stat span { font-size: 14px; color: var(--muted); line-height: 1.3; margin-top: 4px; }
+.tk-stat.sun b { color: var(--sun-ink); }
+.tk-stat.sun { background: var(--sun-soft); border-radius: 12px; padding: 8px 10px; margin: -8px 0 -8px -10px; }
+.tk-foot { font-size: 15px; color: var(--muted); margin: 0; }
+.trip-form { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+input[type="date"] { font: inherit; font-size: 17px; padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+
+/* quiz du jour */
+.levels { display: flex; flex-direction: column; gap: 10px; }
+.lvl { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 14px; align-items: center; background: var(--surface); border-radius: 18px; padding: 14px 16px; box-shadow: var(--shadow); }
+.lvl-badge { width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; }
+.lvl-badge.l1 { background: var(--ok-soft); color: var(--ok); }
+.lvl-badge.l2 { background: var(--sun-soft); color: var(--sun-ink); }
+.lvl-badge.l3 { background: var(--coral-soft); color: var(--coral); }
+.dots { display: flex; gap: 4px; align-items: flex-end; }
+.dots i { display: block; width: 7px; border-radius: 3px; background: currentColor; }
+.dots i:nth-child(1) { height: 10px; } .dots i:nth-child(2) { height: 16px; } .dots i:nth-child(3) { height: 22px; }
+.dots i.off { opacity: 0.25; }
+.lvl-text { display: flex; flex-direction: column; min-width: 0; }
+.lvl-text b { font-family: var(--display); font-size: 21px; line-height: 1.15; }
+.lvl-text span { font-size: 15px; color: var(--muted); line-height: 1.35; }
+.lvl.done { box-shadow: none; background: transparent; border: 2px dashed var(--line); }
+.lvl-score { font-family: var(--display); font-weight: 800; font-size: 22px; color: var(--ok); font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 6px; }
+.rival { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 16px; background: var(--sea-soft); font-size: 16px; }
+.rival b { font-weight: 700; }
+
+/* avatars */
+.av { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 26px; flex-shrink: 0; }
+.av.eric { background: var(--sea); color: var(--on-sea); }
+.av.valerie { background: var(--coral); color: #FFFFFF; }
+.rival .av { width: 40px; height: 40px; font-size: 19px; }
+
+/* thèmes */
+.themes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.theme { text-align: left; background: var(--surface); border: none; border-radius: 18px; padding: 16px; cursor: pointer; display: flex; flex-direction: column; gap: 8px; min-width: 0; box-shadow: var(--shadow); transition: transform 0.15s; }
+.theme:hover { transform: translateY(-2px); }
+.t-ico { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; }
+.t-ico.c0 { background: var(--sea-soft); color: var(--sea); }
+.t-ico.c1 { background: var(--sun-soft); color: var(--sun-ink); }
+.t-ico.c2 { background: var(--coral-soft); color: var(--coral); }
+.theme b { font-family: var(--display); font-size: 19px; line-height: 1.15; }
+.theme > span { font-size: 14px; color: var(--muted); line-height: 1.35; }
+.mini-bar { height: 6px; border-radius: 99px; background: var(--sea-soft); overflow: hidden; margin-top: auto; }
+.mini-bar i { display: block; height: 100%; background: var(--sea); border-radius: 99px; }
+.theme small { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* carte postale : phrase du jour */
+.postcard { background: var(--sun-soft); border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; }
+.postcard .eyebrow { color: var(--sun-ink); }
+.stamp { position: absolute; top: 14px; right: 14px; width: 46px; height: 54px; border: 2px dashed var(--sun-ink); border-radius: 6px; opacity: 0.45; display: grid; place-items: center; }
+.stamp .checker { width: 24px; height: 24px; background-size: 12px 12px; }
+
+/* connexion */
+.people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.person { background: var(--surface); border: none; border-radius: 22px; padding: 22px 18px; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; min-width: 0; box-shadow: var(--shadow); text-align: left; transition: transform 0.15s; }
+.person:hover { transform: translateY(-3px); }
+.person .av { width: 64px; height: 64px; font-size: 30px; }
+.person b { font-family: var(--display); font-size: 28px; line-height: 1; }
+.person span { font-size: 15px; color: var(--muted); line-height: 1.4; }
+.person .go { margin-top: 6px; font-weight: 700; color: var(--sea); font-size: 16px; }
+.note { font-size: 15px; color: var(--muted); margin: 0; }
+
+/* quiz */
+.q-card { gap: 18px; }
+.q-tag { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: var(--sea); }
+.q-tag .ico { width: 20px; height: 20px; }
+.opts { display: flex; flex-direction: column; gap: 10px; }
+.opt { display: flex; align-items: center; gap: 14px; text-align: left; font-size: 19px; line-height: 1.35; padding: 14px 16px; border-radius: 16px; border: 2px solid var(--line); background: var(--surface); cursor: pointer; }
+.opt:hover:not(:disabled) { border-color: var(--sea); }
+.opt:disabled { cursor: default; }
+.letter { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--sea-soft); color: var(--sea); font-weight: 700; font-size: 16px; flex-shrink: 0; }
+.opt.right { border-color: var(--ok); background: var(--ok-soft); }
+.opt.right .letter { background: var(--ok); color: var(--surface); }
+.opt.wrong { border-color: var(--ko); background: var(--ko-soft); }
+.opt.wrong .letter { background: var(--ko); color: var(--surface); }
+.opt.dim { opacity: 0.55; }
+.feedback { border-radius: 16px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.feedback.good { background: var(--ok-soft); }
+.feedback.bad { background: var(--ko-soft); }
+.feedback p { margin: 0; }
+.verdict { font-family: var(--display); font-weight: 800; font-size: 24px; }
+.good .verdict { color: var(--ok); }
+.bad .verdict { color: var(--ko); }
+.feedback .row { margin-top: 4px; }
+
+/* résultat */
+.result { align-items: center; text-align: center; }
+.ring { width: 150px; height: 150px; }
+.ring .bg { stroke: var(--sea-soft); }
+.ring .fg { stroke: var(--sea); transition: stroke-dashoffset 0.8s ease; }
+.ring text { fill: var(--ink); font-family: var(--display); font-weight: 800; }
+.ring .sm { fill: var(--muted); font-family: var(--body); font-weight: 400; }
+
+/* listes de phrases */
+.list { display: flex; flex-direction: column; }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 14px 0; border-top: 1px solid var(--line); align-items: center; }
+.item:first-child { border-top: none; padding-top: 0; }
+.item:last-child { padding-bottom: 0; }
+.item .fr { color: var(--muted); font-size: 16px; grid-column: 1; }
+.item .en { font-weight: 700; font-size: 19px; grid-column: 1; }
+.item .ph { grid-column: 1; color: var(--muted); font-style: italic; font-size: 15px; }
+.item .btn { grid-column: 2; grid-row: 1 / span 3; }
+.pill { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; padding: 2px 9px; border-radius: 99px; background: var(--sun-soft); color: var(--sun-ink); vertical-align: 1px; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 8px; margin: 0 -2px; scrollbar-width: none; }
+.chip { flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; padding: 8px 14px; border-radius: 99px; border: none; background: var(--surface); color: var(--ink); cursor: pointer; box-shadow: var(--shadow); }
+.chip .ico { width: 18px; height: 18px; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+
+/* historique */
+.hist { display: flex; flex-direction: column; gap: 10px; }
+.hrow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 14px; align-items: center; background: var(--surface); border: none; border-radius: 16px; padding: 14px 16px; box-shadow: var(--shadow); text-align: left; cursor: pointer; }
+.hrow .t-ico { width: 40px; height: 40px; border-radius: 12px; }
+.hrow-text { display: flex; flex-direction: column; min-width: 0; }
+.hrow-text b { font-size: 17px; line-height: 1.3; }
+.hrow-text span { font-size: 14px; color: var(--muted); }
+.score-pill { font-family: var(--display); font-weight: 800; font-size: 18px; padding: 6px 12px; border-radius: 12px; font-variant-numeric: tabular-nums; }
+.score-pill.hi { background: var(--ok-soft); color: var(--ok); }
+.score-pill.mid { background: var(--sun-soft); color: var(--sun-ink); }
+.score-pill.lo { background: var(--ko-soft); color: var(--ko); }
+.review { gap: 10px; border-left: 6px solid var(--ok); }
+.review.bad { border-left-color: var(--ko); }
+.review p { margin: 0; }
+.answer-line { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.answer-line .k { font-size: 14px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); min-width: 9em; }
+.answer-line.wrong .v { color: var(--ko); text-decoration: line-through; }
+.answer-line.right .v { color: var(--ok); font-weight: 700; }
+.empty { align-items: flex-start; }
+
+/* barre d'onglets */
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--surface); border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom, 0px); }
+.tabbar-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding-block: 8px; }
+.tab { display: flex; flex-direction: column; align-items: center; gap: 3px; background: none; border: none; cursor: pointer; font-size: 13px; font-weight: 700; color: var(--muted); padding: 2px 0; }
+.tab .pillbg { width: 58px; height: 32px; border-radius: 99px; display: grid; place-items: center; }
+.tab[aria-selected="true"] { color: var(--sea); }
+.tab[aria-selected="true"] .pillbg { background: var(--sea-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-progress .bar i, .ring .fg, .theme, .person { transition: none; }
+}
+@media (max-width: 420px) {
+  .card, .postcard { padding: 18px; }
+  .theme { padding: 14px; }
+  .theme b { font-size: 17px; }
+  .tk-col b { font-size: 17px; }
+  .lvl { padding: 12px 14px; gap: 12px; }
+  .lvl-badge { width: 46px; height: 46px; }
+  .answer-line .k { min-width: 0; width: 100%; }
+}
+</style>
+
+<div class="hero" id="hero"></div>
+<main class="inner" id="view"></main>
+<nav class="tabbar" id="tabbar" hidden>
+  <div class="inner tabbar-in">
+    <button class="tab" id="tab-home" aria-selected="true"><span class="pillbg"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></span>Accueil</button>
+    <button class="tab" id="tab-hist" aria-selected="false"><span class="pillbg"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>Historique</button>
+    <button class="tab" id="tab-lex" aria-selected="false"><span class="pillbg"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19"/></svg></span>Les phrases</button>
+  </div>
+</nav>
+<script>
+/* ---------- contenu ---------- */
+const THEMES = [
+  { id: 'bases', name: 'Les bases', blurb: 'Bonjour, merci, je ne comprends pas…' },
+  { id: 'resto', name: 'Restauration', blurb: 'Commander, poisson ou viande, l\'addition' },
+  { id: 'mer', name: 'La mer', blurb: 'Bateaux, ferries et excursions dans les îles' },
+  { id: 'plage', name: 'La plage', blurb: 'Transats, parasol, oursins et baignade' },
+  { id: 'rencontres', name: 'Rencontres', blurb: 'Se présenter et discuter avec les gens' },
+  { id: 'tourisme', name: 'Tourisme', blurb: 'Visiter, demander, prendre des photos' },
+  { id: 'route', name: 'Se déplacer', blurb: 'Bus, taxi, demander son chemin' },
+  { id: 'hotel', name: 'Hôtel', blurb: 'Arrivée, petit-déjeuner, petits soucis' },
+  { id: 'achats', name: 'Achats et marché', blurb: 'Prix, carte bancaire, goûter au marché' },
+  { id: 'fumeurs', name: 'Fumeurs', blurb: 'Cendrier, du feu, où fumer' },
+  { id: 'sante', name: 'Santé et dépannage', blurb: 'Pharmacie, médecin, objet perdu' },
+  { id: 'croate', name: 'Bonus croate', blurb: 'Quelques mots pour faire plaisir' },
+];
+/* [thème, type, français, anglais, prononciation]
+   type : 'say' = à dire, 'hear' = à comprendre, 'hr' = mot croate */
+const RAW = [
+  ['bases','say','Bonjour','Hello, good morning','hé-lo, goud mor-ning'],
+  ['bases','say','Merci beaucoup','Thank you very much','sènk you véri meutch'],
+  ['bases','say','Excusez-moi (pour attirer l\'attention)','Excuse me','ex-kiouz mi'],
+  ['bases','say','Pardon, désolé','Sorry','so-ri'],
+  ['bases','say','Oui, s\'il vous plaît','Yes, please','yèss, pliiz'],
+  ['bases','say','Non, merci','No, thank you','nô, sènk you'],
+  ['bases','say','Je ne parle pas très bien anglais','I don\'t speak English very well','aï dônt spik ing-lich véri ouèl'],
+  ['bases','say','Vous pouvez parler plus lentement ?','Can you speak more slowly, please?','kèn you spik mor slô-li, pliiz'],
+  ['bases','say','Je ne comprends pas','I don\'t understand','aï dônt eun-deur-stènd'],
+  ['bases','say','Vous pouvez répéter ?','Could you repeat that, please?','koud you ri-pit zat, pliiz'],
+  ['bases','say','Au revoir, bonne journée !','Goodbye, have a nice day!','goud-baï, hav eu naïs dèï'],
+  ['bases','hear','De rien','You\'re welcome','yor ouèl-keum'],
+  ['bases','hear','Je peux vous aider ?','How can I help you?','haou kèn aï hèlp you'],
+
+  ['resto','say','Une table pour deux, s\'il vous plaît','A table for two, please','eu tèï-beul for tou, pliiz'],
+  ['resto','say','On peut s\'installer dehors ?','Can we sit outside?','kèn oui sit aout-saïd'],
+  ['resto','say','La carte, s\'il vous plaît','Can we see the menu, please?','kèn oui si ze mé-niou, pliiz'],
+  ['resto','say','Est-ce que c\'est du poisson ou de la viande ?','Is it fish or meat?','iz it fich or mit'],
+  ['resto','say','Quel est le poisson du jour ?','What is the fish of the day?','ouat iz ze fich ov ze dèï'],
+  ['resto','say','Qu\'est-ce que vous nous conseillez ?','What do you recommend?','ouat dou you ré-ko-mènd'],
+  ['resto','say','C\'est épicé ?','Is it spicy?','iz it spaï-si'],
+  ['resto','say','Un verre de vin rouge, s\'il vous plaît','A glass of red wine, please','eu glass ov rèd ouaïn, pliiz'],
+  ['resto','say','Deux bières, s\'il vous plaît','Two beers, please','tou birz, pliiz'],
+  ['resto','say','Une carafe d\'eau, s\'il vous plaît','Some tap water, please','seum tap ouo-teur, pliiz'],
+  ['resto','say','L\'addition, s\'il vous plaît','The bill, please','ze bil, pliiz'],
+  ['resto','say','C\'était délicieux !','It was delicious!','it ouoz di-li-cheuss'],
+  ['resto','hear','Vous êtes prêts à commander ?','Are you ready to order?','ar you ré-di tou or-deur'],
+  ['resto','hear','Eau plate ou gazeuse ?','Still or sparkling?','stil or spar-kling'],
+  ['resto','hear','Autre chose ?','Anything else?','è-ni-sing èls'],
+  ['resto','hear','Vous avez réservé ?','Do you have a reservation?','dou you hav eu ré-zeur-vèï-cheun'],
+  ['resto','hear','Quelle cuisson pour la viande ?','How would you like your steak?','haou woud you laïk yor stèïk'],
+
+  ['mer','say','D\'où partent les bateaux ?','Where do the boats leave from?','ouèr dou ze bôts liv from'],
+  ['mer','say','Combien coûte une excursion en bateau ?','How much is a boat trip?','haou meutch iz eu bôt trip'],
+  ['mer','say','À quelle heure part le bateau ?','What time does the boat leave?','ouat taïm deuz ze bôt liv'],
+  ['mer','say','Deux billets pour l\'île, s\'il vous plaît','Two tickets to the island, please','tou ti-kits tou zi aï-leund, pliiz'],
+  ['mer','say','On peut se baigner ici ?','Can we swim here?','kèn oui souim hir'],
+  ['mer','say','L\'eau est froide ?','Is the water cold?','iz ze ouo-teur kôld'],
+  ['mer','say','J\'ai le mal de mer','I feel seasick','aï fil si-sik'],
+  ['mer','hear','Le ferry est annulé à cause du vent','The ferry is cancelled because of the wind','ze fè-ri iz kèn-seuld bi-koz ov ze ouind'],
+  ['mer','hear','Mettez votre gilet de sauvetage','Please wear your life jacket','pliiz ouèr yor laïf djè-kit'],
+  ['mer','hear','On s\'arrête ici une heure','We stop here for one hour','oui stop hir for ouann aou-eur'],
+
+  ['plage','say','Où est la plage la plus proche ?','Where is the nearest beach?','ouèr iz ze ni-rist bitch'],
+  ['plage','say','C\'est une plage de sable ou de galets ?','Is it a sandy beach or a pebble beach?','iz it eu sèn-di bitch or eu pè-beul bitch'],
+  ['plage','say','Combien pour deux transats et un parasol ?','How much for two sunbeds and an umbrella?','haou meutch for tou seun-bèdz ènd eun eum-brè-la'],
+  ['plage','say','Où peut-on acheter de la crème solaire ?','Where can we buy sun cream?','ouèr kèn oui baï seun krim'],
+  ['plage','say','Il y a des oursins ?','Are there sea urchins?','ar zèr si eur-tchinz'],
+  ['plage','say','Où peut-on acheter des chaussures d\'eau ?','Where can we buy water shoes?','ouèr kèn oui baï ouo-teur chouz'],
+  ['plage','say','Vous pouvez surveiller nos affaires ?','Can you watch our things, please?','kèn you ouotch aou-eur sings, pliiz'],
+  ['plage','hear','C\'est gratuit','It\'s free','its fri'],
+  ['plage','hear','Drapeau rouge, baignade interdite aujourd\'hui','Red flag, no swimming today','rèd flag, nô soui-ming tou-dèï'],
+
+  ['rencontres','say','Je m\'appelle…','My name is…','maï nèïm iz'],
+  ['rencontres','say','Enchanté','Nice to meet you','naïs tou mit you'],
+  ['rencontres','say','Nous sommes français','We are French','oui ar frèntch'],
+  ['rencontres','say','Nous venons du sud de la France','We come from the south of France','oui keum from ze saouss ov frannss'],
+  ['rencontres','say','Nous sommes en vacances pour une semaine','We are on holiday for a week','oui ar onn ho-li-dèï for eu ouik'],
+  ['rencontres','say','Je vous présente mon mari','This is my husband','ziss iz maï heuz-beund'],
+  ['rencontres','say','Je vous présente ma femme','This is my wife','ziss iz maï ouaïf'],
+  ['rencontres','say','Vous parlez français ?','Do you speak French?','dou you spik frèntch'],
+  ['rencontres','say','Santé !','Cheers!','tchirz'],
+  ['rencontres','hear','Vous venez d\'où ?','Where are you from?','ouèr ar you from'],
+  ['rencontres','hear','C\'est votre première fois en Croatie ?','Is it your first time in Croatia?','iz it yor feurst taïm inn krô-èï-cha'],
+  ['rencontres','hear','Bonnes vacances !','Enjoy your holiday!','èn-djoï yor ho-li-dèï'],
+
+  ['tourisme','say','Où est-ce qu\'on peut manger par ici ?','Where can we eat around here?','ouèr kèn oui it eu-raound hir'],
+  ['tourisme','say','Où est la vieille ville ?','Where is the old town?','ouèr iz zi ôld taoun'],
+  ['tourisme','say','Qu\'est-ce qu\'il faut visiter ?','What should we visit?','ouat choud oui vi-zit'],
+  ['tourisme','say','Combien coûte l\'entrée ?','How much is the entrance?','haou meutch iz zi èn-treunss'],
+  ['tourisme','say','À quelle heure ça ouvre ?','What time does it open?','ouat taïm deuz it ô-peun'],
+  ['tourisme','say','Il y a une visite guidée en français ?','Is there a guided tour in French?','iz zèr eu gaï-did tour inn frèntch'],
+  ['tourisme','say','On peut prendre des photos ?','Can we take photos?','kèn oui tèïk fô-tôz'],
+  ['tourisme','say','Vous pouvez nous prendre en photo ?','Could you take a photo of us?','koud you tèïk eu fô-tô ov euss'],
+  ['tourisme','say','Où est l\'office de tourisme ?','Where is the tourist office?','ouèr iz ze tou-rist o-fiss'],
+  ['tourisme','hear','On ferme à 18 heures','We close at six','oui klôz at siks'],
+
+  ['route','say','Où sont les toilettes ?','Where are the toilets?','ouèr ar ze toï-lèts'],
+  ['route','say','Où est l\'arrêt de bus ?','Where is the bus stop?','ouèr iz ze beuss stop'],
+  ['route','say','C\'est loin ?','Is it far?','iz it far'],
+  ['route','say','Comment va-t-on à… ?','How do we get to…?','haou dou oui guèt tou'],
+  ['route','say','Un billet pour Split, s\'il vous plaît','A ticket to Split, please','eu ti-kit tou split, pliiz'],
+  ['route','say','Vous pouvez nous appeler un taxi ?','Can you call us a taxi?','kèn you kol euss eu tak-si'],
+  ['route','say','Combien pour aller à l\'aéroport ?','How much to the airport?','haou meutch tou zi èr-port'],
+  ['route','say','Vous pouvez me montrer sur la carte ?','Can you show me on the map?','kèn you chô mi onn ze map'],
+  ['route','hear','Allez tout droit, puis tournez à gauche','Go straight on, then turn left','gô strèït onn, zèn teurn lèft'],
+  ['route','hear','C\'est à dix minutes à pied','It\'s a ten-minute walk','its eu tèn mi-nit ouok'],
+  ['route','hear','C\'est à droite','It\'s on the right','its onn ze raït'],
+  ['route','hear','Prochain arrêt','Next stop','nèkst stop'],
+
+  ['hotel','say','Nous avons une réservation au nom de…','We have a booking under the name…','oui hav eu bou-king eun-deur ze nèïm'],
+  ['hotel','say','À quelle heure est le petit-déjeuner ?','What time is breakfast?','ouat taïm iz brèk-feust'],
+  ['hotel','say','Quel est le mot de passe du wifi ?','What\'s the wifi password?','ouats ze ouaï-faï pass-oueurd'],
+  ['hotel','say','La climatisation ne marche pas','The air conditioning doesn\'t work','zi èr keun-di-cheu-ning deu-zeunt oueurk'],
+  ['hotel','say','On peut avoir des serviettes en plus ?','Can we have more towels, please?','kèn oui hav mor taou-eulz, pliiz'],
+  ['hotel','say','On peut laisser nos valises ici ?','Can we leave our bags here?','kèn oui liv aou-eur bagz hir'],
+  ['hotel','hear','Je peux voir vos passeports ?','Can I see your passports?','kèn aï si yor pass-ports'],
+  ['hotel','hear','Il faut libérer la chambre à 11 heures','Check-out is at eleven','tchèk-aout iz at i-lè-veun'],
+  ['hotel','hear','Votre chambre est au deuxième étage','Your room is on the second floor','yor roum iz onn ze sè-keund flor'],
+
+  ['achats','say','Combien ça coûte ?','How much is it?','haou meutch iz it'],
+  ['achats','say','Je peux payer par carte ?','Can I pay by card?','kèn aï pèï baï kard'],
+  ['achats','say','Je regarde seulement, merci','I\'m just looking, thanks','aïm djeust lou-king, sènks'],
+  ['achats','say','Je peux l\'essayer ?','Can I try it on?','kèn aï traï it onn'],
+  ['achats','say','Vous l\'avez en plus petit ?','Do you have a smaller size?','dou you hav eu smo-leur saïz'],
+  ['achats','say','Un kilo de tomates, s\'il vous plaît','A kilo of tomatoes, please','eu ki-lô ov to-ma-tôz, pliiz'],
+  ['achats','say','Je peux goûter ?','Can I taste it?','kèn aï tèïst it'],
+  ['achats','hear','Espèces uniquement','Cash only','kach ônn-li'],
+  ['achats','hear','Vous voulez un sac ?','Do you need a bag?','dou you nid eu bag'],
+  ['achats','hear','Tapez votre code','Enter your PIN','èn-teur yor pinn'],
+
+  ['fumeurs','say','Vous avez un cendrier ?','Do you have an ashtray?','dou you hav eun ach-trèï'],
+  ['fumeurs','say','On peut fumer ici ?','Can we smoke here?','kèn oui smôk hir'],
+  ['fumeurs','say','Vous avez du feu ?','Do you have a lighter?','dou you hav eu laï-teur'],
+  ['fumeurs','say','Où peut-on acheter des cigarettes ?','Where can we buy cigarettes?','ouèr kèn oui baï si-ga-rèts'],
+  ['fumeurs','say','Un paquet de cigarettes, s\'il vous plaît','A pack of cigarettes, please','eu pak ov si-ga-rèts, pliiz'],
+  ['fumeurs','say','Je peux fumer sur le balcon ?','Can I smoke on the balcony?','kèn aï smôk onn ze bal-ko-ni'],
+  ['fumeurs','say','Il y a un espace fumeurs ?','Is there a smoking area?','iz zèr eu smô-king è-ri-eu'],
+  ['fumeurs','say','Ça vous dérange si je fume ?','Do you mind if I smoke?','dou you maïnd if aï smôk'],
+  ['fumeurs','say','Une table en terrasse, s\'il vous plaît','A table on the terrace, please','eu tèï-beul onn ze tè-riss, pliiz'],
+  ['fumeurs','say','Je vais fumer une cigarette dehors','I\'m going outside for a cigarette','aïm gô-ing aout-saïd for eu si-ga-rèt'],
+  ['fumeurs','hear','Zone non-fumeur','Non-smoking area','nonn smô-king è-ri-eu'],
+  ['fumeurs','hear','Vous pouvez fumer en terrasse','You can smoke on the terrace','you kèn smôk onn ze tè-riss'],
+  ['fumeurs','hear','Il est interdit de fumer dans la chambre','Smoking is not allowed in the room','smô-king iz nott eu-laoud inn ze roum'],
+  ['fumeurs','hear','Désolé, je ne fume pas','Sorry, I don\'t smoke','so-ri, aï dônt smôk'],
+
+  ['sante','say','Où est la pharmacie ?','Where is the pharmacy?','ouèr iz ze far-ma-si'],
+  ['sante','say','J\'ai besoin d\'un médecin','I need a doctor','aï nid eu dok-teur'],
+  ['sante','say','J\'ai mal à la tête','I have a headache','aï hav eu hèd-èïk'],
+  ['sante','say','J\'ai marché sur un oursin','I stepped on a sea urchin','aï stèpt onn eu si eur-tchinn'],
+  ['sante','say','J\'ai perdu mon téléphone','I lost my phone','aï lost maï fônn'],
+  ['sante','say','Vous pouvez nous aider ?','Can you help us, please?','kèn you hèlp euss, pliiz'],
+  ['sante','say','Au secours !','Help!','hèlp'],
+  ['sante','hear','Appelez le 112','Call one-one-two','kol ouann ouann tou'],
+
+  ['croate','hr','Bonjour','Dobar dan','do-bar dann'],
+  ['croate','hr','Merci','Hvala','hva-la'],
+  ['croate','hr','S\'il vous plaît','Molim','mo-lim'],
+  ['croate','hr','Au revoir','Doviđenja','do-vi-djé-nia'],
+  ['croate','hr','Santé !','Živjeli!','jiv-yé-li'],
+  ['croate','hr','Oui','Da','da'],
+  ['croate','hr','Non','Ne','nè'],
+  ['croate','hr','L\'addition, s\'il vous plaît','Račun, molim','ra-tchoun, mo-lim'],
+];
+const words = s => s.replace(/[…,.!?]/g, ' ').trim().split(/\s+/).length;
+const P = RAW.map(([c, t, fr, en, ph], id) => {
+  const w = words(en);
+  const lvl = t === 'hr' ? 1 : t === 'hear' ? (w <= 4 ? 2 : 3) : (w <= 4 ? 1 : w <= 6 ? 2 : 3);
+  return { id, c, t, fr, en, ph, lvl };
+});
+const themeName = id => (THEMES.find(t => t.id === id) || {}).name || id;
+const PEOPLE = [
+  { id: 'eric', name: 'Eric', boost: {} },
+  { id: 'valerie', name: 'Valérie', boost: { fumeurs: 2.5 } },
+];
+const LEVELS = [
+  { id: 'tf', name: 'Très facile', n: 15, opts: 3, desc: '15 questions courtes, 3 réponses au choix',
+    pool: p => p.lvl === 1 && p.t !== 'hear', rev: 0 },
+  { id: 'f', name: 'Facile', n: 10, opts: 4, desc: '10 questions, des phrases un peu plus longues',
+    pool: p => p.lvl <= 2, rev: 0.15 },
+  { id: 'n', name: 'Normal', n: 10, opts: 4, desc: '10 questions sur tout, dans les deux sens',
+    pool: () => true, rev: 0.35 },
+];
+const THEME_N = 8;
+const DEFAULT_TRIP = '2027-05-16';
+
+/* ---------- progression : sur l'appareil, et en ligne quand c'est possible ---------- */
+const LS = 'anglais-croatie-v3';
+let local = (() => { try { return JSON.parse(localStorage.getItem(LS)) || {}; } catch (e) { return {}; } })();
+local.profiles = local.profiles || {};
+local.trip = local.trip || { date: DEFAULT_TRIP, updatedAt: 0 };
+function prof(id) {
+  const p = local.profiles[id] || (local.profiles[id] = {});
+  p.stats = p.stats || {}; p.days = p.days || {}; p.history = p.history || []; p.updatedAt = p.updatedAt || 0;
+  return p;
+}
+function persistLocal() { try { localStorage.setItem(LS, JSON.stringify(local)); } catch (e) {} }
+
+let db = null, synced = false, writeChain = Promise.resolve();
+function pushDoc(path, obj) {
+  if (!db) return;
+  const body = JSON.parse(JSON.stringify(obj));
+  writeChain = writeChain.then(() => db.doc(path).set(body)).catch(() => {});
+}
+function saveProfile(id) { const p = prof(id); p.updatedAt = Date.now(); persistLocal(); pushDoc('progress/' + id, p); }
+function saveTrip(date) { local.trip = { date, updatedAt: Date.now() }; persistLocal(); pushDoc('settings/trip', local.trip); }
+
+(async () => {
+  try { db = window.claude && window.claude.use ? await window.claude.use('db') : null; } catch (e) { db = null; }
+  if (!db) return;
+  try {
+    const merge = async (path, mine, apply) => {
+      const snap = await db.doc(path).get();
+      const remote = snap.exists ? snap.data() : null;
+      if (remote && (remote.updatedAt || 0) > (mine.updatedAt || 0)) apply(JSON.parse(JSON.stringify(remote)));
+      else if ((mine.updatedAt || 0) > 0) await db.doc(path).set(JSON.parse(JSON.stringify(mine)));
+    };
+    for (const person of PEOPLE) await merge('progress/' + person.id, prof(person.id), v => { local.profiles[person.id] = v; });
+    await merge('settings/trip', local.trip, v => { local.trip = v; });
+    synced = true; persistLocal();
+    if (!Q) render();
+  } catch (e) { db = null; }
+})();
+
+/* ---------- calculs ---------- */
+function dayKey(d) { const x = d || new Date(); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); }
+function dayDone(id, key) { const d = prof(id).days[key]; return !!d && Object.keys(d).length > 0; }
+function streak(id) {
+  let d = new Date(), n = 0;
+  if (!dayDone(id, dayKey(d))) d.setDate(d.getDate() - 1);
+  while (dayDone(id, dayKey(d))) { n++; d.setDate(d.getDate() - 1); }
+  return n;
+}
+function daysToTrip() {
+  const [y, m, d] = local.trip.date.split('-').map(Number);
+  const trip = new Date(y, m - 1, d), now = new Date(); now.setHours(0, 0, 0, 0);
+  return Math.round((trip - now) / 86400000);
+}
+const isKnown = (id, p) => { const s = prof(id).stats[p.id]; return !!s && s.ok >= 2 && s.ok > s.ko; };
+const knownCount = (id, list) => (list || P).filter(p => isKnown(id, p)).length;
+const plural = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
+
+function hash(s) { let h = 1779033703; for (const ch of s) { h = Math.imul(h ^ ch.charCodeAt(0), 3432918353); h = h << 13 | h >>> 19; } return h >>> 0; }
+function rng(seed) { let a = seed; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(arr, r) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+/* Les phrases ratées reviennent plus souvent, celles vues hier ou aujourd'hui moins. */
+function weight(id, p, boostThemes) {
+  const s = prof(id).stats[p.id];
+  let w = s ? Math.max(0.3, 1 + 2 * (s.ko || 0) - 0.6 * (s.ok || 0)) : 2.2;
+  if (p.t === 'hr') w *= 0.5;
+  if (boostThemes) w *= PEOPLE.find(x => x.id === id).boost[p.c] || 1;
+  if (s && s.last) {
+    const y = new Date(); y.setDate(y.getDate() - 1);
+    if (s.last === dayKey()) w *= 0.15; else if (s.last === dayKey(y)) w *= 0.35;
+  }
+  return w;
+}
+function buildQuiz(id, pool0, n, nOpts, rev, seed, boostThemes) {
+  const r = rng(seed), pool = pool0.slice(), picked = [];
+  while (picked.length < n && pool.length) {
+    const ws = pool.map(p => weight(id, p, boostThemes));
+    let x = r() * ws.reduce((a, b) => a + b, 0), i = 0;
+    while (i < pool.length - 1 && (x -= ws[i]) > 0) i++;
+    picked.push(pool.splice(i, 1)[0]);
+  }
+  return picked.map(p => {
+    const dir = p.t === 'hear' ? 'hear' : p.t === 'hr' ? 'hr' : (r() < rev ? 'en2fr' : 'fr2en');
+    const field = fieldOf(dir);
+    const same = shuffle(P.filter(q => q.id !== p.id && q.t === p.t && q.c === p.c), r);
+    const other = shuffle(P.filter(q => q.id !== p.id && q.t === p.t && q.c !== p.c), r);
+    const seen = new Set([p[field]]), wrong = [];
+    for (const q of same.concat(other)) { if (wrong.length === nOpts - 1) break; if (!seen.has(q[field])) { seen.add(q[field]); wrong.push(q.id); } }
+    return { pid: p.id, dir, opts: shuffle([p.id, ...wrong], r), chosen: null };
+  });
+}
+const fieldOf = dir => (dir === 'hear' || dir === 'en2fr') ? 'fr' : 'en';
+
+/* ---------- voix ----------
+   Sur Claude : voix naturelle de Claude. Ailleurs : la plus belle voix féminine anglaise du téléphone. */
+const hasSynth = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+const canSpeak = hasSynth || !!(window.claude && window.claude.use);
+let tts = null;
+(async () => { try { tts = window.claude && window.claude.use ? await window.claude.use('tts') : null; } catch (e) { tts = null; } })();
+const FEMALE = /(female|samantha|serena|karen|moira|tessa|fiona|kate|libby|sonia|maisie|jenny|aria|natasha|hazel|susan|zira|victoria|allison|ava|martha|stephanie|catherine|emma|amy|olivia|joanna|kendra|salli|ivy|nicky|google uk english female|google us english)/i;
+const MALE = /(male\b|daniel|george|arthur|oliver|alex\b|fred|ryan|thomas|guy|david|mark|james|brian|matthew|rishi|aaron|gordon|lee\b)/i;
+const QUALITY = /(natural|neural|premium|enhanced|online|siri)/i;
+let voiceEn = null, voiceHr = null;
+function pickVoices() {
+  if (!hasSynth) return;
+  const vs = speechSynthesis.getVoices();
+  const score = v => (FEMALE.test(v.name) ? 10 : 0) - (MALE.test(v.name) && !/female/i.test(v.name) ? 20 : 0)
+    + (QUALITY.test(v.name) ? 6 : 0) + (/en[-_]GB/i.test(v.lang) ? 2 : 0) + (v.localService ? 0 : 1);
+  const en = vs.filter(v => /^en([-_]|$)/i.test(v.lang)).sort((a, b) => score(b) - score(a));
+  voiceEn = en[0] || null;
+  voiceHr = vs.find(v => /^hr/i.test(v.lang)) || null;
+}
+if (hasSynth) { pickVoices(); speechSynthesis.onvoiceschanged = pickVoices; }
+function synthSpeak(p) {
+  if (!hasSynth) return;
+  try {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(p.en.replace(/…/g, ''));
+    const hr = p.t === 'hr', v = hr ? voiceHr : voiceEn;
+    if (v) u.voice = v;
+    u.lang = v ? v.lang : (hr ? 'hr-HR' : 'en-GB');
+    u.rate = 0.9; u.pitch = 1.05;
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function speak(p) {
+  const text = p.en.replace(/…/g, '');
+  if (tts) {
+    tts.speak(text, { voice: 'airy', language: p.t === 'hr' ? 'hr' : 'en', rate: 0.9 })
+      .catch(e => { if (e && (e.code === 'not_granted' || e.code === 'unavailable')) { tts = null; synthSpeak(p); } });
+    return;
+  }
+  synthSpeak(p);
+}
+/* ---------- affichage ---------- */
+const hero = document.getElementById('hero'), view = document.getElementById('view'), tabbar = document.getElementById('tabbar');
+const tabs = { home: document.getElementById('tab-home'), hist: document.getElementById('tab-hist'), lex: document.getElementById('tab-lex') };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const GOOD = ['Bravo !', 'Exactement.', 'Yes, perfect!', 'Parfait.', 'Bien joué !', 'Very good!'];
+const BAD = ['Presque !', 'Pas tout à fait.', 'Elle reviendra bientôt.', 'Raté, mais elle va rentrer.'];
+
+const ICONS = {
+  bases: '<path d="M4 5h16v11H10l-5 4v-4H4z"/>',
+  resto: '<path d="M7 3v18M5 3v5a2 2 0 0 0 4 0V3M17 21V3c-2.5 1.5-3 5-3 8h3"/>',
+  mer: '<path d="M3 17h18l-2.5 4h-13zM12 3v14M12 4l6 9.5h-6"/>',
+  plage: '<path d="M3 12a9 9 0 0 1 18 0zM12 12v7.5a2 2 0 0 1-4 0"/>',
+  rencontres: '<circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.4 6 6M15.5 14.3c3 .2 5.5 2.2 5.5 5.7"/>',
+  tourisme: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+  route: '<rect x="5" y="3" width="14" height="14" rx="2.5"/><path d="M5 10.5h14M8 17v3M16 17v3"/><circle cx="8.5" cy="13.8" r=".9"/><circle cx="15.5" cy="13.8" r=".9"/>',
+  hotel: '<path d="M3 18.5V6M3 14h18v4.5M21 14v-2.5A3.5 3.5 0 0 0 17.5 8H11v6"/><circle cx="7" cy="10.5" r="2"/>',
+  achats: '<path d="M5 8h14l-1 13H6zM9 8V6.5a3 3 0 0 1 6 0V8"/>',
+  fumeurs: '<path d="M3 15h13v4H3zM16 15h5v4h-5M18 12c0-2 2-2 2-4s-2-2-2-4"/>',
+  sante: '<path d="M9 3.5h6v5.5h5.5v6H15v5.5H9V15H3.5V9H9z"/>',
+  croate: '<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="4" y="4" width="8" height="8" fill="currentColor" stroke="none"/><rect x="12" y="12" width="8" height="8" fill="currentColor" stroke="none"/>',
+  speaker: '<path d="M4 9.5h4l5-4v13l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+  plane: '<path d="M21 12.5c0-.8-.7-1.5-1.5-1.5H15L10.5 3H8.5l2.2 8H6L4.5 9H3l1 3.5L3 16h1.5L6 14h4.7l-2.2 8h2l4.5-8h4.5c.8 0 1.5-.7 1.5-1.5z" fill="currentColor" stroke="none"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  daily: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+};
+const icon = (k, cls) => `<svg class="ico ${cls || ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k] || ''}</svg>`;
+const themeTint = id => 'c' + (THEMES.findIndex(t => t.id === id) % 3);
+const WAVES = `<svg class="waves" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
+  <path class="w2" d="M0 22 C 200 2 400 40 600 20 S 1000 4 1200 22 V46 H0Z"/>
+  <path class="w1" d="M0 30 C 180 14 380 46 600 30 S 1020 16 1200 32 V46 H0Z"/></svg>`;
+const BRAND = `<div class="brand"><span class="checker" aria-hidden="true"></span><span>Anglais pour la Croatie</span></div>`;
+
+let me = null, page = 'home', Q = null, lexTheme = 'bases', histOpen = null;
+try { const last = localStorage.getItem(LS + '-who'); if (PEOPLE.some(x => x.id === last)) me = last; } catch (e) {}
+const nameOf = id => PEOPLE.find(x => x.id === id).name;
+const levelOf = m => LEVELS.find(l => l.id === m);
+const modeName = m => levelOf(m) ? 'Quiz du jour · ' + levelOf(m).name : themeName(m);
+const modeIcon = m => levelOf(m) ? `<span class="t-ico c0">${icon('daily')}</span>` : `<span class="t-ico ${themeTint(m)}">${icon(m)}</span>`;
+const avatar = id => `<span class="av ${id}" aria-hidden="true">${esc(nameOf(id)[0])}</span>`;
+const switchBtn = () => `<button class="switch" id="switch">${avatar(me)}Changer</button>`;
+const listenBtn = (p, cls) => canSpeak ? `<button class="btn listen ${cls || ''}" data-say="${p.id}">${icon('speaker')}Écouter</button>` : '';
+const fem = s => me === 'valerie' ? s.replace('prêt ', 'prête ').replace('prêt.', 'prête.') : s;
+
+function setChrome(showTabs) {
+  tabbar.hidden = !showTabs;
+  document.body.classList.toggle('no-tabs', !showTabs);
+  for (const k in tabs) tabs[k].setAttribute('aria-selected', page === k);
+}
+function compactHero(title, sub) {
+  hero.className = 'hero compact';
+  hero.innerHTML = `<div class="inner hero-in"><div class="hero-top">${BRAND}${switchBtn()}</div>
+    <h1>${esc(title)}</h1>${sub ? `<p>${esc(sub)}</p>` : ''}</div>${WAVES}`;
+  bindSwitch();
+}
+function bindSwitch() { const s = document.getElementById('switch'); if (s) s.onclick = () => { Q = null; me = null; render(); }; }
+
+function render() {
+  if (!me) return login();
+  setChrome(true);
+  if (page === 'lex') lexicon();
+  else if (page === 'hist') histOpen === null ? historyList() : historyDetail(histOpen);
+  else home();
+  window.scrollTo({ top: 0 });
+}
+
+function login() {
+  setChrome(false);
+  hero.className = 'hero';
+  hero.innerHTML = `<div class="inner hero-in">${BRAND}
+    <h1>Prêts pour l'Adriatique ?</h1>
+    <p>Un petit quiz par jour pour se débrouiller en anglais au restaurant, à la plage et partout ailleurs.</p></div>${WAVES}`;
+  view.innerHTML = `
+    <div class="people">${PEOPLE.map(x => {
+      const s = streak(x.id);
+      return `<button class="person" data-person="${x.id}">
+        ${avatar(x.id)}
+        <b>${esc(x.name)}</b>
+        <span>${s ? plural(s, 'jour') + ' d\'affilée' : 'Pas encore de série'}<br>${knownCount(x.id)} phrases sues</span>
+        <span class="go">C'est moi →</span>
+      </button>`;
+    }).join('')}</div>
+    <p class="note">${synced ? 'La progression est enregistrée en ligne : vous la retrouvez sur n\'importe quel appareil.' : 'La progression est enregistrée sur cet appareil. Faites le quiz toujours depuis le même téléphone pour garder votre série.'}</p>`;
+  view.querySelectorAll('[data-person]').forEach(b => b.onclick = () => {
+    me = b.dataset.person; page = 'home'; histOpen = null;
+    try { localStorage.setItem(LS + '-who', me); } catch (e) {}
+    render();
+  });
+  window.scrollTo({ top: 0 });
+}
+
+function countdownHtml() {
+  const n = daysToTrip(), name = esc(nameOf(me));
+  if (n > 1) return `<p class="hello-name">Bonjour ${name}, plus que</p>
+    <div class="count"><span class="count-n">${n}</span><span class="count-l">jours avant ton voyage<br>en Croatie !</span></div>`;
+  const msg = n === 1 ? 'C\'est demain : départ pour la Croatie !'
+    : n === 0 ? 'C\'est aujourd\'hui : bon voyage !'
+    : n >= -7 ? `Profite bien de la Croatie ! Retour dans ${plural(7 + n, 'jour')}.`
+    : 'J\'espère que la Croatie t\'a plu !';
+  return `<p class="hello-name">Bonjour ${name},</p><p class="count-msg">${msg}</p>`;
+}
+function fmtDay(iso, opts) { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('fr-FR', opts); }
+function plusDays(iso, k) { const [y, m, d] = iso.split('-').map(Number); return dayKey(new Date(y, m - 1, d + k)); }
+
+function home() {
+  const today = dayKey(), done = prof(me).days[today] || {};
+  const other = PEOPLE.find(x => x.id !== me);
+  const pool = P.filter(p => p.t !== 'hr');
+  const pod = pool[Math.floor(rng(hash(today + 'phrase'))() * pool.length)];
+  const s = streak(me), back = plusDays(local.trip.date, 7);
+  hero.className = 'hero';
+  hero.innerHTML = `<div class="inner hero-in"><div class="hero-top">${BRAND}${switchBtn()}</div>${countdownHtml()}</div>${WAVES}`;
+  bindSwitch();
+  const os = streak(other.id);
+  view.innerHTML = `
+    <section class="ticket" aria-label="Le voyage">
+      <div class="tk-route">
+        <div class="tk-col"><span class="tk-lab">Départ</span><b>${esc(fmtDay(local.trip.date, { weekday: 'short', day: 'numeric', month: 'long' }))}</b></div>
+        <div class="tk-plane">${icon('plane')}</div>
+        <div class="tk-col right"><span class="tk-lab">Retour</span><b>${esc(fmtDay(back, { weekday: 'short', day: 'numeric', month: 'long' }))}</b></div>
+      </div>
+      <div class="tk-tear" aria-hidden="true"></div>
+      <div class="tk-stats">
+        <div class="tk-stat sun"><b>${s}</b><span>jour${s > 1 ? 's' : ''} d'affilée</span></div>
+        <div class="tk-stat"><b>${prof(me).history.length}</b><span>quiz faits</span></div>
+        <div class="tk-stat"><b>${knownCount(me)}</b><span>phrases sues sur ${P.length}</span></div>
+      </div>
+      <p class="tk-foot"><button class="link" id="editTrip">Changer la date du voyage</button></p>
+      <div class="trip-form" id="tripForm" hidden>
+        <label for="tripDate" class="note">Date de départ</label>
+        <input type="date" id="tripDate" value="${esc(local.trip.date)}">
+        <button class="btn small" id="saveTrip">Enregistrer</button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>Les quiz du jour</h2><span>Nouvelles questions chaque jour</span></div>
+      <div class="levels">${LEVELS.map((l, i) => {
+        const sc = done[l.id];
+        const dots = `<span class="dots">${[0, 1, 2].map(k => `<i class="${k > i ? 'off' : ''}"></i>`).join('')}</span>`;
+        return `<div class="lvl ${sc !== undefined ? 'done' : ''}">
+          <span class="lvl-badge l${i + 1}">${sc !== undefined ? icon('check') : dots}</span>
+          <span class="lvl-text"><b>${esc(l.name)}</b><span>${sc !== undefined ? 'Fait aujourd\'hui. Reviens demain !' : esc(l.desc)}</span></span>
+          ${sc !== undefined ? `<span class="lvl-score">${sc}/${l.n}</span>` : `<button class="btn small" data-level="${l.id}">Jouer</button>`}
+        </div>`;
+      }).join('')}</div>
+      <div class="rival">${avatar(other.id)}<span><b>${esc(other.name)}</b> : ${os ? plural(os, 'jour') + ' d\'affilée' : 'pas encore de série'}, ${knownCount(other.id)} phrases sues.</span></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><h2>S'entraîner par thème</h2><span>${THEMES.length} thèmes</span></div>
+      <div class="themes">${THEMES.map(t => {
+        const list = P.filter(p => p.c === t.id), k = knownCount(me, list);
+        return `<button class="theme" data-theme-id="${t.id}">
+          <span class="t-ico ${themeTint(t.id)}">${icon(t.id)}</span>
+          <b>${esc(t.name)}</b><span>${esc(t.blurb)}</span>
+          <span class="mini-bar" aria-hidden="true"><i style="width:${(k / list.length) * 100}%"></i></span>
+          <small>${k} sur ${list.length} phrases sues</small>
+        </button>`;
+      }).join('')}</div>
+    </section>
+
+    <section class="postcard">
+      <span class="stamp" aria-hidden="true"><span class="checker"></span></span>
+      <p class="eyebrow">Phrase du jour · ${esc(themeName(pod.c))}</p>
+      <p class="muted">${esc(pod.fr)}</p>
+      <p class="big">${esc(pod.en)}</p>
+      <p class="phon">Se prononce : « ${esc(pod.ph)} »</p>
+      <div class="row">${listenBtn(pod)}</div>
+    </section>`;
+  view.querySelectorAll('[data-level]').forEach(b => b.onclick = () => startQuiz(b.dataset.level));
+  view.querySelectorAll('[data-theme-id]').forEach(b => b.onclick = () => startQuiz(b.dataset.themeId));
+  document.getElementById('editTrip').onclick = () => { document.getElementById('tripForm').hidden = false; document.getElementById('tripDate').focus(); };
+  document.getElementById('saveTrip').onclick = () => {
+    const v = document.getElementById('tripDate').value;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(v)) { saveTrip(v); render(); }
+  };
+}
+
+function startQuiz(mode) {
+  const level = levelOf(mode);
+  let items;
+  if (level) {
+    items = buildQuiz(me, P.filter(level.pool), level.n, level.opts, level.rev, hash(me + dayKey() + level.id), true);
+  } else {
+    const pool = P.filter(p => p.c === mode);
+    items = buildQuiz(me, pool, Math.min(THEME_N, pool.length), 4, 0.2, Date.now() >>> 0, false);
+  }
+  Q = { mode, items, i: 0, score: 0 };
+  question();
+}
+
+function promptHtml(q, withListen) {
+  const p = P[q.pid], L = withListen ? `<div class="row">${listenBtn(p)}</div>` : '';
+  if (q.dir === 'hear') return `<p class="eyebrow">On te dit…</p><p class="big">« ${esc(p.en)} »</p>${L}<p class="muted">Ça veut dire :</p>`;
+  if (q.dir === 'en2fr') return `<p class="eyebrow">Que veut dire…</p><p class="big">« ${esc(p.en)} »</p>${L}`;
+  if (q.dir === 'hr') return `<p class="eyebrow">En croate, comment dire…</p><p class="big">« ${esc(p.fr)} »</p>`;
+  return `<p class="eyebrow">Comment dire en anglais…</p><p class="big">« ${esc(p.fr)} »</p>`;
+}
+
+function quizHero() {
+  hero.className = 'hero compact';
+  hero.innerHTML = `<div class="inner hero-in">
+    <div class="hero-top">${BRAND}<button class="quit" id="quit">Arrêter</button></div>
+    <h1>${esc(modeName(Q.mode))}</h1>
+    <div class="hero-progress">
+      <div class="meta"><span>Question ${Q.i + 1} sur ${Q.items.length}</span><span>${Q.score} bonne${Q.score > 1 ? 's' : ''} réponse${Q.score > 1 ? 's' : ''}</span></div>
+      <div class="bar"><i style="width:${(Q.i / Q.items.length) * 100}%"></i></div>
+    </div></div>${WAVES}`;
+  document.getElementById('quit').onclick = () => { Q = null; page = 'home'; render(); };
+}
+
+function question() {
+  setChrome(false);
+  const q = Q.items[Q.i], p = P[q.pid], f = fieldOf(q.dir);
+  quizHero();
+  view.innerHTML = `
+    <section class="card q-card">
+      <span class="q-tag">${icon(p.c)}${esc(themeName(p.c))}</span>
+      ${promptHtml(q, true)}
+      <div class="opts">${q.opts.map((oid, k) => `<button class="opt" id="opt-${k}" data-k="${k}"><span class="letter">${'ABCD'[k]}</span><span>${esc(P[oid][f])}</span></button>`).join('')}</div>
+      <div id="fb"></div>
+    </section>`;
+  view.querySelectorAll('.opt').forEach(b => b.onclick = () => answer(+b.dataset.k));
+  window.scrollTo({ top: 0 });
+}
+
+function answer(k) {
+  const q = Q.items[Q.i], p = P[q.pid], good = q.opts[k] === q.pid;
+  q.chosen = q.opts[k];
+  view.querySelectorAll('.opt').forEach((b, j) => {
+    b.disabled = true;
+    if (q.opts[j] === q.pid) b.classList.add('right');
+    else if (j === k) b.classList.add('wrong');
+    else b.classList.add('dim');
+  });
+  const st = prof(me).stats, s = st[p.id] || (st[p.id] = { ok: 0, ko: 0 });
+  if (good) { Q.score++; s.ok++; } else s.ko++;
+  s.last = dayKey();
+  saveProfile(me);
+  const meta = hero.querySelector('.meta span:last-child');
+  if (meta) meta.textContent = `${Q.score} bonne${Q.score > 1 ? 's' : ''} réponse${Q.score > 1 ? 's' : ''}`;
+  const bar = hero.querySelector('.bar i'); if (bar) bar.style.width = ((Q.i + 1) / Q.items.length) * 100 + '%';
+  const r = Math.random(), verdict = good ? GOOD[Math.floor(r * GOOD.length)] : BAD[Math.floor(r * BAD.length)];
+  const last = Q.i === Q.items.length - 1;
+  document.getElementById('fb').innerHTML = `
+    <div class="feedback ${good ? 'good' : 'bad'}">
+      <span class="verdict">${verdict}</span>
+      <p><b>${esc(p.en)}</b> = ${esc(p.fr)}</p>
+      <p class="phon">Se prononce : « ${esc(p.ph)} »</p>
+      <div class="row">${listenBtn(p)}<button class="btn" id="next">${last ? 'Voir mon score' : 'Question suivante →'}</button></div>
+    </div>`;
+  if (q.dir === 'fr2en' || q.dir === 'hr') speak(p);
+  const n = document.getElementById('next');
+  n.focus({ preventScroll: true });
+  n.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  n.onclick = () => { if (last) finish(); else { Q.i++; question(); } };
+}
+
+function ring(sc, tot) {
+  const C = 2 * Math.PI * 62, off = C * (1 - sc / tot);
+  return `<svg class="ring" viewBox="0 0 150 150" role="img" aria-label="${sc} sur ${tot}">
+    <circle class="bg" cx="75" cy="75" r="62" fill="none" stroke-width="12"/>
+    <circle class="fg" cx="75" cy="75" r="62" fill="none" stroke-width="12" stroke-linecap="round"
+      stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" transform="rotate(-90 75 75)"/>
+    <text x="75" y="80" text-anchor="middle" font-size="38">${sc}</text>
+    <text class="sm" x="75" y="104" text-anchor="middle" font-size="15">sur ${tot}</text></svg>`;
+}
+
+function finish() {
+  const pr = prof(me), level = levelOf(Q.mode);
+  if (level) { const d = pr.days[dayKey()] || (pr.days[dayKey()] = {}); d[level.id] = Q.score; }
+  pr.history.unshift({ at: new Date().toISOString(), mode: Q.mode, score: Q.score, total: Q.items.length,
+    qs: Q.items.map(q => [q.pid, q.dir, q.opts, q.chosen]) });
+  if (pr.history.length > 150) pr.history.length = 150;
+  saveProfile(me);
+  const sc = Q.score, tot = Q.items.length;
+  const msg = sc === tot ? 'Sans faute ! Tu es prêt pour la Croatie.'
+    : sc >= tot - 2 ? 'Très bien. Encore quelques jours et ce sera parfait.'
+    : sc >= tot / 2 ? 'Pas mal du tout. Les phrases ratées reviendront plus souvent.'
+    : 'C\'est en se trompant qu\'on retient. On remet ça demain.';
+  const missed = Q.items.filter(q => q.chosen !== q.pid).map(q => P[q.pid]);
+  const mode = Q.mode; Q = null;
+  setChrome(false);
+  hero.className = 'hero compact';
+  hero.innerHTML = `<div class="inner hero-in"><div class="hero-top">${BRAND}</div><h1>${esc(modeName(mode))}</h1><p>Terminé ! Ce quiz est rangé dans ton historique.</p></div>${WAVES}`;
+  view.innerHTML = `
+    <section class="card result">
+      ${ring(sc, tot)}
+      <p class="big">${esc(fem(msg))}</p>
+      <p class="muted">Série en cours : ${plural(streak(me), 'jour')} d'affilée.</p>
+    </section>
+    ${missed.length ? `<section class="section"><h2>À revoir</h2><div class="card"><div class="list">${missed.map(item).join('')}</div></div></section>` : ''}
+    <div class="row">
+      ${level ? '' : `<button class="btn ghost" id="again">Refaire ce thème</button>`}
+      <button class="btn" id="back">Retour à l'accueil</button>
+    </div>`;
+  document.getElementById('back').onclick = () => { page = 'home'; render(); };
+  const a = document.getElementById('again'); if (a) a.onclick = () => startQuiz(mode);
+  window.scrollTo({ top: 0 });
+}
+
+function fmtWhen(iso) {
+  const d = new Date(iso);
+  return d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' à ' + d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+}
+const scoreClass = (s, t) => s / t >= 0.8 ? 'hi' : s / t >= 0.5 ? 'mid' : 'lo';
+
+function historyList() {
+  const h = prof(me).history;
+  compactHero('Mon historique', 'Tous tes quiz, avec les corrections à relire.');
+  view.innerHTML = h.length
+    ? `<div class="hist">${h.map((e, i) => `
+        <button class="hrow" data-hist="${i}">
+          ${modeIcon(e.mode)}
+          <span class="hrow-text"><b>${esc(modeName(e.mode))}</b><span>${esc(fmtWhen(e.at))}</span></span>
+          <span class="score-pill ${scoreClass(e.score, e.total)}">${e.score}/${e.total}</span>
+        </button>`).join('')}</div>`
+    : `<section class="card empty"><p class="big">Pas encore de quiz terminé.</p>
+        <p class="muted">Chaque quiz fini s'enregistre ici avec toutes ses questions et les corrections, pour pouvoir les relire.</p>
+        <button class="btn" id="go">Faire le quiz du jour</button></section>`;
+  view.querySelectorAll('[data-hist]').forEach(b => b.onclick = () => { histOpen = +b.dataset.hist; render(); });
+  const g = document.getElementById('go'); if (g) g.onclick = () => { page = 'home'; render(); };
+}
+
+function historyDetail(i) {
+  const e = prof(me).history[i];
+  if (!e) { histOpen = null; return historyList(); }
+  compactHero(modeName(e.mode), fmtWhen(e.at));
+  view.innerHTML = `
+    <section class="card result">
+      ${ring(e.score, e.total)}
+      <button class="btn ghost small" id="backHist">← Retour à l'historique</button>
+    </section>
+    ${e.qs.map(([pid, dir, opts, chosen], n) => {
+      const p = P[pid], f = fieldOf(dir), good = chosen === pid;
+      if (!p) return '';
+      const mine = chosen === null || chosen === undefined || !P[chosen] ? '—' : esc(P[chosen][f]);
+      return `<section class="card review ${good ? 'good' : 'bad'}">
+        <p class="eyebrow">Question ${n + 1} · ${good ? 'juste' : 'à revoir'}</p>
+        ${promptHtml({ pid, dir }, false)}
+        ${good
+          ? `<div class="answer-line right"><span class="k">Ta réponse</span><span class="v">${esc(p[f])}</span></div>`
+          : `<div class="answer-line wrong"><span class="k">Ta réponse</span><span class="v">${mine}</span></div>
+             <div class="answer-line right"><span class="k">Bonne réponse</span><span class="v">${esc(p[f])}</span></div>`}
+        <p><b>${esc(p.en)}</b> = ${esc(p.fr)}</p>
+        <p class="phon">Se prononce : « ${esc(p.ph)} »</p>
+        <div class="row">${listenBtn(p)}</div>
+      </section>`;
+    }).join('')}`;
+  document.getElementById('backHist').onclick = () => { histOpen = null; render(); };
+}
+
+function item(p) {
+  return `<div class="item"><span class="fr">${p.t === 'hear' ? '<span class="pill">On te dira</span> ' : ''}${esc(p.fr)}</span><span class="en">${esc(p.en)}</span><span class="ph">« ${esc(p.ph)} »</span>${canSpeak ? `<button class="btn listen" data-say="${p.id}" aria-label="Écouter">${icon('speaker')}</button>` : ''}</div>`;
+}
+
+function lexicon() {
+  const list = P.filter(p => p.c === lexTheme);
+  compactHero('Toutes les phrases', `${P.length} phrases rangées par thème, à écouter et relire.`);
+  view.innerHTML = `
+    <div class="chips">${THEMES.map(t => `<button class="chip" data-lex="${t.id}" aria-pressed="${t.id === lexTheme}">${icon(t.id)}${esc(t.name)}</button>`).join('')}</div>
+    <section class="card">
+      <div class="row"><span class="t-ico ${themeTint(lexTheme)}">${icon(lexTheme)}</span><h2>${esc(themeName(lexTheme))}</h2></div>
+      <div class="list">${list.map(item).join('')}</div>
+      <button class="btn" id="lexquiz">Faire le quiz de ce thème</button>
+    </section>`;
+  view.querySelectorAll('[data-lex]').forEach(b => b.onclick = () => {
+    lexTheme = b.dataset.lex; lexicon();
+    const c = view.querySelector(`[data-lex="${lexTheme}"]`); if (c) c.scrollIntoView({ inline: 'center', block: 'nearest' });
+  });
+  document.getElementById('lexquiz').onclick = () => startQuiz(lexTheme);
+}
+
+for (const k in tabs) tabs[k].onclick = () => { Q = null; page = k; histOpen = null; render(); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-say]');
+  if (b) speak(P[+b.dataset.say]);
+});
+render();
+</script>
+
+</body>
+</html>
